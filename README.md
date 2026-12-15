@@ -1,6 +1,9 @@
 # HustleHub+
 
-[![CI](https://github.com/EMKNDW/insy7314-g2-2026-insy7314-2026-poe-st10443760/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/EMKNDW/insy7314-g2-2026-insy7314-2026-poe-st10443760/actions/workflows/ci.yml)
+> **Case study:** [portfolio](https://muaaz-abdool-gaffoor.github.io/projects/hustlehub-plus.html) · **Demo:** [video](https://youtu.be/rdra1YC_wak)
+>
+> Security-first freelance marketplace (React, Node.js, Express, MongoDB) with JWT and role-based access, an audit log and a DevSecOps pipeline (Semgrep, gitleaks, Trivy, OWASP ZAP). I was the group leader.
+
 
 **Part 3 demonstration video:** https://youtu.be/rdra1YC_wak
 
